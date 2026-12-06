@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8" />
+    <title>ICPC2026-R-Shanghai 游记 | WRYYY</title>
+    <meta name="author" content="WRYYY" />
+    <meta name="description" content="願いはきっと叶うと" />
+    <meta name="keywords" content="" />
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+    />
+    <link rel="icon" href="/images/avatar.png" />
+    <link rel="preconnect" href="https://s4.zstatic.net" />
+<script src="https://s4.zstatic.net/ajax/libs/vue/3.3.7/vue.global.prod.min.js"></script>
+<link rel="stylesheet" href="https://s4.zstatic.net/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+<link rel="preconnect" href="https://fonts.googleapis.cn" />
+<link rel="preconnect" href="https://fonts.gstatic.cn" crossorigin />
+<link
+    rel="stylesheet"
+    href="https://fonts.googleapis.cn/css2?family=Fira+Code:wght@400;500;600;700&family=Lexend:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;600;700;800;900&display=swap"
+/>
+<script> const mixins = {}; </script>
+
+<script src="https://polyfill.alicdn.com/v3/polyfill.min.js?features=default"></script>
+
+
+<script src="https://s4.zstatic.net/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="https://s4.zstatic.net/ajax/libs/highlightjs-line-numbers.js/2.8.0/highlightjs-line-numbers.min.js"></script>
+<link
+    rel="stylesheet"
+    href="https://s4.zstatic.net/ajax/libs/highlight.js/11.9.0/styles/github.min.css"
+/>
+<script src="/js/lib/highlight.js"></script>
+
+
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="https://s4.zstatic.net/ajax/libs/KaTeX/0.16.9/katex.min.css" />
+<script src="/js/lib/math.js"></script>
+
+
+<script src="/js/lib/preview.js"></script>
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/css/main.css" />
+
+<!-- hexo injector head_end start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" integrity="sha512-fHwaWebuwA7NSF5Qg/af4UeDx9XqUpYpOGgubo3yWu+b2IQR4UeQwbb42Ti7gVAjNtVoI/I9TEoYeu9omwcC6g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 8.1.2"></head>
+<body>
+    <div id="layout">
+        <transition name="fade">
+            <div id="loading" v-show="loading">
+                <div id="loading-circle">
+                    <h2>LOADING</h2>
+                    <p>加载过慢请开启缓存 浏览器默认开启</p>
+                    <img src="/images/loading.gif" />
+                </div>
+            </div>
+        </transition>
+        <div id="menu" :class="{ hidden: hiddenMenu, 'menu-color': menuColor}">
+    <nav id="desktop-menu">
+        <a class="title" href="/">
+            <span>WRYYY</span>
+        </a>
+        
+        <a href="/">
+            <i class="fa-solid fa-house fa-fw"></i>
+            <span>&ensp;Home</span>
+        </a>
+        
+        <a href="/about">
+            <i class="fa-solid fa-id-card fa-fw"></i>
+            <span>&ensp;About</span>
+        </a>
+        
+        <a href="/archives">
+            <i class="fa-solid fa-box-archive fa-fw"></i>
+            <span>&ensp;Archives</span>
+        </a>
+        
+        <a href="/categories">
+            <i class="fa-solid fa-bookmark fa-fw"></i>
+            <span>&ensp;Categories</span>
+        </a>
+        
+        <a href="/tags">
+            <i class="fa-solid fa-tags fa-fw"></i>
+            <span>&ensp;Tags</span>
+        </a>
+        
+    </nav>
+    <nav id="mobile-menu">
+        <div class="title" @click="showMenuItems = !showMenuItems">
+            <i class="fa-solid fa-bars fa-fw"></i>
+            <span>&emsp;WRYYY</span>
+        </div>
+        <transition name="slide">
+            <div class="items" v-show="showMenuItems">
+                
+                <a href="/">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-house fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">Home</div>
+                    </div>
+                </a>
+                
+                <a href="/about">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-id-card fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">About</div>
+                    </div>
+                </a>
+                
+                <a href="/archives">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-box-archive fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">Archives</div>
+                    </div>
+                </a>
+                
+                <a href="/categories">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-bookmark fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">Categories</div>
+                    </div>
+                </a>
+                
+                <a href="/tags">
+                    <div class="item">
+                        <div style="min-width: 20px; max-width: 50px; width: 10%">
+                            <i class="fa-solid fa-tags fa-fw"></i>
+                        </div>
+                        <div style="min-width: 100px; max-width: 150%; width: 20%">Tags</div>
+                    </div>
+                </a>
+                
+            </div>
+        </transition>
+    </nav>
+</div>
+<transition name="fade">
+    <div id="menu-curtain" @click="showMenuItems = !showMenuItems" v-show="showMenuItems"></div>
+</transition>
+
+        <div id="main" :class="loading ? 'into-enter-from': 'into-enter-active'">
+            <div class="article">
+    <div>
+        <h1>ICPC2026-R-Shanghai 游记</h1>
+    </div>
+    <div class="info">
+        <span class="date">
+            <span class="icon">
+                <i class="fa-solid fa-calendar fa-fw"></i>
+            </span>
+            2026/12/6
+        </span>
+        
+        
+        <span class="tags">
+            <span class="icon">
+                <i class="fa-solid fa-tags fa-fw"></i>
+            </span>
+            
+            
+            <span class="tag">
+                
+                <a href="/tags/%E6%B8%B8%E8%AE%B0/" style="color: #00a596">
+                    游记
+                </a>
+            </span>
+            
+        </span>
+        
+    </div>
+    
+    <div class="content" v-pre>
+        <p>省流：Cu中上位。</p>
+<span id="more"></span>
+
+<h2 id="Day-1"><a href="#Day-1" class="headerlink" title="Day -1"></a>Day -1</h2><p>由于火车需要花费 28个小时之久，完全无法接受，所以我们只能选择坐飞机提前到上海，好贵QAQ。</p>
+<p>没有预料到有飞机餐，本来做好晚上饿肚子去见张队的打算的。</p>
+<p>可惜 verlan 不吃蘑菇，那个飞机餐还挺好吃的。</p>
+<p>到上海晚上七点一十左右，然后滑行了至少半个点（）。</p>
+<p>好热。。。</p>
+<p>sakana本来和张队说的是七点零五到，可惜滑行加步行出站花了得有一个小时，于是和他们体验了一次磁悬浮列车，好贵。。。</p>
+<p>等到了吃饭的地方已经九点多了，苦了张队等了我们那么久。</p>
+<p>火锅好吃😋。</p>
+<h2 id="Day-0"><a href="#Day-0" class="headerlink" title="Day 0"></a>Day 0</h2><p>早上因为肚子疼起了个大早，难受。</p>
+<p>一直磨到了十点我们才前往签到。</p>
+<p>不得不说，到的早就是好，有很多小活动这次终于能参加了，拿下了很多东西，周边不错。</p>
+<p><img src="/images/5t5.jpg" alt="5t5"></p>
+<p><img src="/images/doll.jpg" alt="doll"></p>
+<p>中午依旧和 shu 的同学吃饭，品尝了一下 shu 的食堂，果然校内价钱还是比较便宜的，换外边得贵死我。</p>
+<p>吃完饭好困，干脆在开幕式上睡了会。然后和 verlan 会合，热身赛启动！</p>
+<p>俩氵题加一原题（），是我们做过的，直接借过了。</p>
+<p>切完三题直接开始耍起。自觉无戏属于是。</p>
+<p>晚上还是和 shu 的同学去吃饭，最终还是选择去吃烤鱼，贵死了，这就是上海物价吗？😥</p>
+<p>吃完饭打算尽早回去，路上依旧算法群固定话题。</p>
+<p>希望明天不会软脚。</p>
+<h2 id="Day-1-1"><a href="#Day-1-1" class="headerlink" title="Day 1"></a>Day 1</h2><p>起床！参赛！ACM！</p>
+<p>好热好热好热好热好热好热好热好热。</p>
+<p>我去东北厚度要给我热死了。</p>
+<p>sakana 和 verlan 都表示要上厕所，于是我一个人先去来赛场，等得无聊先趴了一会。</p>
+<p>接近开题的时候都到齐了，于是紧张刺激的 ICPC 开始了！</p>
+<p>上来还是找签到，看到一道还行的于是就开始研究，看了看榜 verlan 说会了，然后给我写代码一遍借过了。</p>
+<p><del>冲进 Au 区。</del></p>
+<p>接下来 verlan 开了 L 题，我和 sakana 就负责去看看别的，没一会 L 有思路了，我听了一遍构造方法，判定这个构造就是对的，于是开写。</p>
+<p>过了样例，手搓了几个，然后 WA 了一发。（固定环节了属于是）</p>
+<p>我还说这不可能错，最优构造情况下就是可以二分判定结果。</p>
+<p>搞半天是范围搞错爆 long long 了（</p>
+<p>成功 AC。</p>
+<p>跟榜做 CH。由于 verlan 不会图论，所以便由我和 sakana 负责 C，他独自开 H。</p>
+<p>太久没写树上 dp 换根 dp 了，写的很慢，终于写完测了一发上交挂了。</p>
+<p>然后换 verlan 写 H。</p>
+<p><del>喜闻乐见</del>的坐牢环节开始了。</p>
+<p>前前后后我 C 换了三个转移方程，最后发现是自己想复杂了，然后写了个异常简单的方程总是在封榜前过去了，没招了。</p>
+<p>还是不能有太长的思维链。</p>
+<p>此时要 Cu 需要三题快，我们铁首了，难受。</p>
+<p>verlan 在我写的过程中说又会 H 了，我询问 sakana 他也说是对的，我们就打算还是看看 H，做个保底措施，想着想着 verlan 写完了，我们手搓了几个样例，决定提交。</p>
+<p>这 H 怎么评得这么慢啊这 H 怎么评得这么慢啊这 H 怎么评得这么慢啊这 H 怎么评得这么慢啊这 H 怎么评得这么慢啊这 H 怎么评得这么慢啊这 H 怎么评得这么慢啊</p>
+<p>急急急急急急急急急急急急急急急</p>
+<p>由于 H 总是不出来，我就决定先写和 sakana 一起想的 K。</p>
+<p>写着的途中 H AC 了，这下爽了。</p>
+<p>由于稳 Cu 了，我们就轻松了，但因为 5 题可以 AG，于是我还是打算蒸一手 K。</p>
+<p>改了一堆错，在最后十分钟感觉到正确做法，但因为码力低下，棋差一招了，尽力了。</p>
+<p>不过因为稳 Cu 了所以其实没有多伤心，反倒是喜悦之心溢于言表了。</p>
+<p>这个赛季总算是没有打水漂。</p>
+<p>前往颁奖典礼，在大屏幕上看到自己的队伍真是异常激动，由于我们校区没啥训练时间，校区层面也基本是 0 支持，差不多只有周末 VP 一场和周三固定的周赛，也没啥补题，能拿下 Cu 算是不愧对新生一队的名号了，总的来说我是很满意的。</p>
+<p><del>没打过奶龙队不满意。</del></p>
+<p>CuCuCuCuCuCuCuCuCuCuCuCuCu</p>
+<p><img src="/images/CU.jpg" alt="cu"></p>
+<p>终于届到了。</p>
+<p>由于我还不确定 K 的做法是否有问题，所以后面我要是做出来了可能会比较红温，那真是错失 Ag 了。</p>
+<p>至于现在，当然是开心的。</p>
+<p>然后就是天气原因航班取消😓</p>
+<p>绷不住了。</p>
+<p>改签后又贵了一百多，我的钱啊😭。</p>
+<p>晚上打算带队员们出去吃点好的，于是去吃了自助，应该是自开学以来吃的最好的一顿了。</p>
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>願いはきっと叶うと</mtext></mrow><annotation encoding="application/x-tex">
+願いはきっと叶うと
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord cjk_fallback">願いはきっと叶うと</span></span></span></span></span>
+
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>A</mi><mi>n</mi><mi>d</mi><mtext> </mtext><mi>i</mi><mi>t</mi><mtext> </mtext><mi>s</mi><mi>h</mi><mi>a</mi><mi>l</mi><mi>l</mi><mtext> </mtext><mi>b</mi><mi>e</mi><mtext> </mtext><mi>b</mi><mi>e</mi><mi>s</mi><mi>t</mi><mi>o</mi><mi>w</mi><mi>e</mi><mi>d</mi><mtext> </mtext><mi>u</mi><mi>p</mi><mi>o</mi><mi>n</mi><mtext> </mtext><mi>y</mi><mi>o</mi><mi>u</mi><mo separator="true">,</mo><mtext> </mtext><mi>t</mi><mi>h</mi><mi>e</mi><mtext> </mtext><mi>s</mi><mi>t</mi><mi>a</mi><mi>r</mi><mtext> </mtext><mi>w</mi><mi>h</mi><mi>i</mi><mi>c</mi><mi>h</mi><mtext> </mtext><mi>y</mi><mi>o</mi><mi>u</mi><mtext> </mtext><mi>h</mi><mi>a</mi><mi>v</mi><mi>e</mi><mtext> </mtext><mi>l</mi><mi>o</mi><mi>n</mi><mi>g</mi><mi>e</mi><mi>d</mi><mtext> </mtext><mi>f</mi><mi>o</mi><mi>r</mi><mtext>——</mtext></mrow><annotation encoding="application/x-tex">
+And it shall be bestowed upon you, the star which you have longed for——
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mord"> </span><span class="mord mathnormal">i</span><span class="mord mathnormal">t</span><span class="mord"> </span><span class="mord mathnormal">s</span><span class="mord mathnormal">ha</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord"> </span><span class="mord mathnormal">b</span><span class="mord mathnormal">e</span><span class="mord"> </span><span class="mord mathnormal">b</span><span class="mord mathnormal">es</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="mord mathnormal">e</span><span class="mord mathnormal">d</span><span class="mord"> </span><span class="mord mathnormal">u</span><span class="mord mathnormal">p</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord"> </span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mord mathnormal">o</span><span class="mord mathnormal">u</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"> </span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mord mathnormal">e</span><span class="mord"> </span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord"> </span><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="mord mathnormal">hi</span><span class="mord mathnormal">c</span><span class="mord mathnormal">h</span><span class="mord"> </span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mord mathnormal">o</span><span class="mord mathnormal">u</span><span class="mord"> </span><span class="mord mathnormal">ha</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">e</span><span class="mord"> </span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mord mathnormal">e</span><span class="mord mathnormal">d</span><span class="mord"> </span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal" style="margin-right:0.0278em;">or</span><span class="mord">——</span></span></span></span></span>
+
+<span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>带走你想要的那颗星吧</mtext></mrow><annotation encoding="application/x-tex">
+带走你想要的那颗星吧
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord cjk_fallback">带走你想要的那颗星吧</span></span></span></span></span>
+
+
+
+<p>鬼故事：期末月了😭。</p>
+
+    </div>
+    
+    
+    
+    
+    
+    
+    
+</div>
+
+            <footer id="footer">
+    <div id="footer-wrap">
+        <div>
+            &copy;
+            2022 - 2026 WRYYY
+            <span id="footer-icon">
+                <i class="fa-solid fa-font-awesome fa-fw"></i>
+            </span>
+            &commat;WRYYY
+        </div>
+        <div>
+            Based on the <a target="_blank" rel="noopener" href="https://hexo.io">Hexo Engine</a> &amp;
+            <a target="_blank" rel="noopener" href="https://github.com/theme-particlex/hexo-theme-particlex">ParticleX Theme</a>
+        </div>
+        
+    </div>
+</footer>
+
+        </div>
+        
+        <transition name="fade">
+            <div id="preview" ref="preview" v-show="previewShow">
+                <img id="preview-content" ref="previewContent" />
+            </div>
+        </transition>
+        
+    </div>
+    <script src="/js/main.js"></script>
+    
+    
+
+
+
+
+    
+</body>
+</html>
